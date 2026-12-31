@@ -1,0 +1,12 @@
+name = "Skilltree Anywhare"
+description = "Customize your skill tree right from the Wardrobe in the main menu - no need to start a server, join a lobby or be in a game."
+author = "local"
+version = "0.2"
+api_version = 10
+dst_compatible = true
+client_only_mod = true
+all_clients_require_mod = false
+forumthread = ""
+icon_atlas = "modicon.xml"
+icon = "modicon.tex"
+configuration_options = {}
